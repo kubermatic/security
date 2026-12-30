@@ -15,6 +15,7 @@ These rules are for the Kubermatic security team. They apply to every advisory i
 Accept a report only when all points are done:
 
 - [ ] The title follows `<Product>: <what an attacker can do>`
+- [ ] No answer still says "Please choose". GitHub cannot block this, so ask the reporter
 - [ ] "Affected products" has one row for each package and release line
 - [ ] The description starts with the table below
 - [ ] The severity is set, or the table says who will rate it
