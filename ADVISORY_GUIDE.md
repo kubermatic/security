@@ -54,8 +54,6 @@ Accept a report only when all points are done:
 
 A report from the GitHub form already has the first five answers. Move them into the table.
 
-**Who can read it:** a person who reports through GitHub can read the description and the comments of that advisory. Write only facts there, and discuss internal questions somewhere else. Do not add a reporter to an advisory that has internal notes.
-
 ## Before publishing
 
 - [ ] The fix is released, and "Patched versions" is filled in for each release line
